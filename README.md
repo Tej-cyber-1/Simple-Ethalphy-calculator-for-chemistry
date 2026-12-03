@@ -8,6 +8,8 @@ ThermoStats is a simple chemistry calculator designed to help users calculate th
 
 The application takes chemical formulas for reactants and products, balances the chemical equation, and calculates the reaction's enthalpy change using Hess's Law.
 
+Learn more about Hess's Law here: `https://en.wikipedia.org/wiki/Hess%27s_law`
+
 The goal of this project was to apply introductory computer science concepts to a practical problem related to chemistry and chemical engineering.
 
 ## Features
