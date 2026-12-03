@@ -2,6 +2,8 @@
 
 A Python-based chemical reaction enthalpy calculator developed as a final project for **CISC106: Introduction to Computer Science for Engineers**, taught by Professor Wassil at the **University of Delaware** during Fall 2026.
 
+Demo video: https://youtu.be/2rOL-wHHndk
+
 ## About the Project
 
 ThermoStats is a simple chemistry calculator designed to help users calculate the standard enthalpy change of chemical reactions.
